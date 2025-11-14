@@ -1,0 +1,79 @@
+/* General layout */
+.checkout-container {
+  width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  font-family: Arial;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.checkout-steps {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.checkout-steps a {
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  color: #444;
+}
+
+.checkout-steps a.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.checkout-content {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.confirm {
+  background: green;
+}
